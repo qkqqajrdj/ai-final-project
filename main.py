@@ -35,8 +35,9 @@ def 정제(행들, 설정):
             버림["수치가 비어 있음"] += 1
             continue
 
+        정리된_값 = 원값.replace(",", "").replace("원", "").strip()
         try:
-            값 = int(원값)
+            값 = float(정리된_값)
         except ValueError:
             버림["숫자가 아님"] += 1
             continue
